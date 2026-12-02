@@ -6,7 +6,7 @@
 
 **((DEBAR))** is an **Awikworks DIWO (Do It With Others)** workshop for assembling a **Wemos D1 Mini** microcontroller-based oscillator instrument. Participants build a simple Frequency Modulation (FM) synthesizer circuit with a single potentiometer, wirelessly controlled using a smartphone as a sequencer. The program equips participants with a functional experimental sound-making device ready to be integrated into live performances.
 
-To assemble this instrument, each participant needs one **Wemos D1 Mini** microcontroller, one **Linear Potentiometer (B10K or B50K)**, and a **Micro USB cable**. The circuit forms a simple audio filter built from one **270 Ohm resistor**, one **100nF capacitor**, and one **10uF capacitor**. This electronic circuit is routed to a **3.5mm female audio socket** as the final output path to a speaker or mixer. All components are soldered onto a custom **PCB**.
+To assemble this instrument, each participant needs one **Wemos D1 Mini** microcontroller, one **Linear Potentiometer (B10K or B50K)**, and a **Micro USB cable**. The circuit forms a simple audio filter built from one **270 Ohm resistor**, one **100nF capacitor**, and one **10uF capacitor**. This electronic circuit is routed to a **3.5mm female audio socket** as the final output path to a speaker or mixer. All components are soldered onto a custom **PCB**. .
 
 ### Bill of Materials (BOM)
 
